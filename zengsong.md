@@ -14,7 +14,7 @@ https://share.weiyun.com/528uluU
 
 ## 最后最最重要的一定记得，如图点击一下
 
-![最后点击](https://github.com/heshowmethegold/robot/blob/master/tupian.png)
+![最后点击](http://upload-images.jianshu.io/upload_images/3974504-c11b79ce04b85744.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
 
 然后就愉快的搞定了，最后出现的错误页面可以不用管，直接关闭APP就可以了。
 
