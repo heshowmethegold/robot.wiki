@@ -12,6 +12,10 @@ https://share.weiyun.com/5Dsq1Wm
 
 安装后打开，然后按正常的抢红包流程，登录QQ，验证手机。
 
+## 特别注意一个QQ号不能重复绑定多个手机，请注意QQ号和手机唯一对应，如果你有多个手机号，请用多个QQ绑定。
+
+## 如果你是帮朋友操作，请用朋友的QQ号绑定，不要用自己的哦，会导致自己的绑定失效。
+
 ## 最后最最重要的一定记得，如图点击一下
 
 ![最后点击](http://upload-images.jianshu.io/upload_images/3974504-c11b79ce04b85744.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
